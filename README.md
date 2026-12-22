@@ -64,9 +64,9 @@ Two-way data binding:
 
 ```html
 <input v-model="firstName">
-v.model.lazy="..." // Syncs input after change event
-v.model.number="..." // Always returns a number
-v.model.trim="..." // Strips whitespace
+v-model.lazy="..." // Syncs input after change event
+v-model.number="..." // Always returns a number
+v-model.trim="..." // Strips whitespace
 ```
 
 ## List rendering
@@ -94,7 +94,7 @@ To iterate through objects:
 Using v-for with a component:
 
 ```html
-<cart-product v-for="item in products" :product="item" :key="item.id">
+<cart-product v-for="item in products" :product="item" :key="item.id"></cart-product>
 ```
 
 ## Binding
@@ -130,7 +130,7 @@ Passing arguments to a computed binding:
 </template>
 
 <script>
-  import ProductComponent from @/components/ProductComponent
+  import ProductComponent from '@/components/ProductComponent'
   
   export default {
     components: { ProductComponent },
@@ -282,14 +282,14 @@ Inside parent component:
 
 ```js
 methods: {
-  incWithVal: function (toAdd) { ... }
+  incWithVal: function (toAdd) { /* ... */ }
 }
 ```
 
 Inside button-counter template:
 
 ```js
-this.$emit('incrementyBy', 5)
+this.$emit('incrementBy', 5)
 ```
 
 ## Life cycle hooks
@@ -385,7 +385,7 @@ Library for server side rendering, code-splitting, hot-reloading, static generat
       }
     },
     mounted () {
-      this.someVar: {
+      this.someVar = {
         level1: {
           level2: {
             level3: 'something old'
@@ -457,8 +457,10 @@ The example below is a bad example on how you should be using filters:
 
 <script>
   export default {
-    data() { 
-      moneyVar: 3.50
+    data() {
+      return {
+        moneyVar: 3.50
+      }
     },
     filters: {
       money: function (value) {
