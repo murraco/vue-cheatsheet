@@ -7,7 +7,7 @@ A simplified cheatsheet along with some tips for people who often work with Vue.
 
 ## Stack
 
-![](https://img.shields.io/badge/vue_2-✓-blue.svg)
+Vue 2.
 
 ## Table of contents
 
