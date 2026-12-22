@@ -294,7 +294,7 @@ this.$emit('incrementBy', 5)
 
 ## Life cycle hooks
 
-```
+```text
 beforeCreate
 created
 beforeMount
