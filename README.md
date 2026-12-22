@@ -356,7 +356,7 @@ Use of `AppLayout` with custom data for the slots:
 
 ## Libraries you should know
 
-**[Vue CLI](https://router.vuejs.org)**
+**[Vue CLI](https://cli.vuejs.org/)**
 
 Command line interface for rapid Vue development.
 
