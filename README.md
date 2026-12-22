@@ -1,6 +1,7 @@
-> **Archived.** Unmaintained, kept for reference.
-
 # Vue Cheatsheet
+
+> [!NOTE]
+> Archived and read-only. Adapted from the [Vue Mastery cheat sheet](https://web.archive.org/web/20260722082137/https://www.vuemastery.com/vue-cheat-sheet/) (© Code Pop), with additions from contributors; written for Vue 2 and not maintained.
 
 A simplified cheatsheet along with some tips for people who often work with Vue.js.
 
