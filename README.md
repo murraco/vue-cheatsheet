@@ -364,11 +364,11 @@ Command line interface for rapid Vue development.
 
 Navigation for a Single-Page Application.
 
-**[Vue DevTools](https://github.com/vuejs/vue-devtools)**
+**[Vue DevTools](https://github.com/vuejs/devtools-v6)**
 
 Browser extension for debugging Vue applications.
 
-**[Nuxt.js](https://nuxtjs.org)**
+**[Nuxt.js](https://nuxt.com)**
 
 Library for server side rendering, code-splitting, hot-reloading, static generation and more.
 
