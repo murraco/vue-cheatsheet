@@ -29,9 +29,7 @@ A simplified cheatsheet along with some tips for people who often work with Vue.
   * [Learn the difference between props and data](#4-learn-the-difference-between-props-and-data)
   * [Have a plan for loading elements](#5-have-a-plan-for-loading-elements)
   * [Make common filters global](#6-make-common-filters-global)
-* [Contribution](#contribution)
 * [License](#license)
-* [Support](#support)
 
 ## Expressions
 
@@ -487,19 +485,6 @@ We should make it a global filter:
 </script>
 ```
 
-## Contribution
-
-- Report issues
-- Open pull request with improvements
-- Spread the word
-- Reach out to me directly at <mauriurraco@gmail.com>
-
 ## License
 
 Released under the [MIT License](LICENSE).
-
-## Support
-
-If this project helped you, consider buying me a coffee ☕️
-
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/murraco)
