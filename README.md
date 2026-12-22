@@ -402,7 +402,7 @@ Library for server side rendering, code-splitting, hot-reloading, static generat
 </script>
 ```
 
-That method looks like it should work, say you have an input that matches `someVar.level1.level2.level3`, if you ran this method it would not update the model. Instead you need to use `Vue.set` or in a SPC (Single Page Component) you'd just use `this.$set`:
+That method looks like it should work, say you have an input that matches `someVar.level1.level2.level3`, if you ran this method it would not update the model. Instead you need to use `Vue.set` or in a Single File Component (SFC) you'd just use `this.$set`:
 
 ```vue
 <script>
